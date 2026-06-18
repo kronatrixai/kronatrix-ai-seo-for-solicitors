@@ -1,1 +1,13 @@
-Asset folder for KRONATRIX solicitor site.
+KRONATRIX solicitor site asset guide
+
+Required asset paths used by the HTML:
+- assets/logo.webp
+- assets/mascot.webp
+- assets/og-image.webp
+- assets/favicon-32.png
+- assets/favicon-64.png
+- assets/apple-touch-icon.png
+
+Do not rename these files unless you also update every HTML/meta reference.
+Keep all images inside the assets folder.
+Use lowercase filenames with no spaces.
