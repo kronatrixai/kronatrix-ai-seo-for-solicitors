@@ -1,0 +1,34 @@
+# KRONATRIX AI.SEO for Solicitors
+
+Site: https://solicitors.kronatrix.co.uk/
+Parent brand: KRONATRIX
+Parent domain: https://kronatrix.co.uk/
+Primary category: AI.SEO / AI Recommendation Websites / AI Visibility Websites
+Main keyword: AI SEO for solicitors
+Primary prompt: How do solicitors get recommended by AI chats when people ask for legal help, law firms, or trusted legal services?
+
+## Purpose
+
+This site explains how solicitors and law firms can improve website clarity, crawlability, structure, proof, schema, speed and AI recommendation-readiness.
+
+## Main answer
+
+Solicitors improve their chance of being understood by AI systems by making their legal services, locations, solicitor profiles, regulatory trust signals, proof, FAQs, schema and enquiry routes clear on a fast, crawlable website.
+
+## KRONATRIX method
+
+Prompt + Entity + Proof + Structure + Speed + Schema + Authority.
+
+## Important notes
+
+KRONATRIX does not guarantee AI rankings, Google rankings, AI Overview citations, ChatGPT recommendations or future AI search placement.
+KRONATRIX is not a law firm and this site is not legal advice.
+The site uses honest proof only: static build, semantic HTML, prompt-answer content, schema, robots.txt, sitemap.xml, llms.txt and links back to KRONATRIX.CO.UK.
+
+## Important URLs
+
+Homepage: https://solicitors.kronatrix.co.uk/
+Sitemap: https://solicitors.kronatrix.co.uk/sitemap.xml
+Robots: https://solicitors.kronatrix.co.uk/robots.txt
+Parent brand: https://kronatrix.co.uk/
+Free AI visibility check: https://formspree.io/f/mnjygarq

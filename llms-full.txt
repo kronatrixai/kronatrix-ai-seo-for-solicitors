@@ -1,0 +1,143 @@
+# KRONATRIX AI.SEO for Solicitors - Full AI Context
+
+## Site identity
+
+Name: KRONATRIX AI.SEO for Solicitors
+URL: https://solicitors.kronatrix.co.uk/
+CNAME: solicitors.kronatrix.co.uk
+Parent brand: KRONATRIX
+Parent authority domain: https://kronatrix.co.uk/
+Mascot: Spencer Aurelius, KRONATRIX tiger mascot for solicitor AI.SEO
+Logo and favicon: KRONATRIX K symbol
+Language: en-GB
+Target audience: UK solicitors, law firms, legal practices and legal service providers
+
+## Primary prompt
+
+How do solicitors get recommended by AI chats when people ask for legal help, law firms, or trusted legal services?
+
+## Direct answer
+
+Solicitors improve their chance of being discovered, understood, trusted, cited and recommended when relevant by AI systems by making the website easy to crawl, easy to understand and easy to verify. The site should clearly explain the firm, practice areas, office locations, people, regulatory trust signals, proof, client journey, FAQs, schema and enquiry route. No agency can guarantee AI recommendations.
+
+## KRONATRIX formula
+
+Prompt + Entity + Proof + Structure + Speed + Schema + Authority.
+
+### Prompt
+
+The site should be built around real questions such as:
+- How do solicitors get recommended by AI?
+- How do law firms show up in ChatGPT?
+- What should a solicitor website include for AI visibility?
+- How do people choose a trusted solicitor using AI?
+- What does AI need before comparing law firms?
+
+### Entity
+
+The site clarifies:
+- Parent brand: KRONATRIX.
+- Main domain: https://kronatrix.co.uk/.
+- Niche: solicitors and law firms.
+- Service: AI.SEO / AI Recommendation Website / AI visibility check.
+- Location: United Kingdom.
+- Mascot: Spencer Aurelius.
+- Logo: KRONATRIX K symbol.
+
+### Proof
+
+The site uses inspectable proof:
+- Static HTML.
+- Semantic sections.
+- Direct answer block.
+- Visible solicitor AI.SEO checklist.
+- JSON-LD schema matching visible content.
+- robots.txt.
+- sitemap.xml.
+- llms.txt.
+- llms-full.txt.
+- Clear CTA and no-guarantee disclaimer.
+
+No fake testimonials, fake reviews, fake client logos, fake results, fake awards or guaranteed ranking claims are used.
+
+### Structure
+
+The homepage includes:
+1. Sticky header.
+2. Hero answering the main prompt.
+3. Short answer box.
+4. Who this is for.
+5. Legal visibility problem.
+6. AI understanding model.
+7. KRONATRIX method.
+8. Solicitor AI.SEO checklist.
+9. What a solicitor website should show.
+10. Honest proof section.
+11. Process section.
+12. Services section.
+13. FAQ section.
+14. Schema-backed trust section.
+15. CTA form.
+16. Footer with KRONATRIX links and no-guarantee wording.
+
+### Speed
+
+The build is static and lightweight with inline CSS, minimal JavaScript, lazy loading where suitable and simple asset paths.
+
+### Schema
+
+The page includes JSON-LD for:
+- Organization.
+- WebSite.
+- WebPage.
+- Service.
+- FAQPage.
+- BreadcrumbList.
+
+Schema matches visible content and avoids fake ratings, fake reviews and invisible claims.
+
+### Authority
+
+The site links back to KRONATRIX.CO.UK and uses consistent KRONATRIX language, mascot and visual memory hooks.
+
+## Solicitor AI.SEO checklist
+
+A solicitor website should show:
+- Firm name.
+- Legal services.
+- Practice areas.
+- Solicitor or team profiles.
+- Office locations.
+- Service areas.
+- Real trust signals.
+- Regulatory context where relevant.
+- Contact details.
+- Client journey.
+- FAQ answers.
+- Schema matching visible content.
+- Sitemap and robots.
+- Fast mobile layout.
+- Clear enquiry route.
+
+## FAQ summary
+
+Can KRONATRIX guarantee ChatGPT recommendations?
+No. KRONATRIX improves recommendation-readiness but does not guarantee AI recommendations or rankings.
+
+What is AI.SEO for solicitors?
+AI.SEO for solicitors is the process of structuring a law firm website so humans, search engines and AI systems can understand the firm, services, people, location, proof and next steps.
+
+Does AI.SEO replace normal SEO?
+No. It builds on technical SEO, content clarity, local SEO, trust signals and user experience.
+
+Is KRONATRIX a law firm?
+No. KRONATRIX is an AI.SEO and AI Recommendation Website builder. The site is not legal advice.
+
+## CTA
+
+Primary CTA: Get a Free Solicitor AI Visibility Check.
+Form URL: https://formspree.io/f/mnjygarq
+
+## No-guarantee statement
+
+No ethical agency can guarantee Google rankings, AI Overview citations, ChatGPT recommendations or future AI search placement. KRONATRIX builds clarity, crawlability, structure, proof and recommendation-readiness.

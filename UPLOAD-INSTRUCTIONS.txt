@@ -1,0 +1,99 @@
+KRONATRIX AI.SEO FOR SOLICITORS - UPLOAD INSTRUCTIONS
+
+Repo title:
+kronatrix-ai-seo-for-solicitors
+
+Repo description:
+AI.SEO website for solicitors and law firms who want clearer, faster, schema-supported websites built to be understood by Google, ChatGPT, Gemini, Perplexity and future AI search systems.
+
+Final URL:
+https://solicitors.kronatrix.co.uk/
+
+CNAME file content:
+solicitors.kronatrix.co.uk
+
+MAIN STEP-BY-STEP
+
+1. Create a new GitHub repository named:
+   kronatrix-ai-seo-for-solicitors
+
+2. Add this repository description:
+   AI.SEO website for solicitors and law firms who want clearer, faster, schema-supported websites built to be understood by Google, ChatGPT, Gemini, Perplexity and future AI search systems.
+
+3. Unzip the website package.
+
+4. Open the folder named:
+   kronatrix-ai-seo-for-solicitors
+
+5. Select everything inside the folder:
+   - index.html
+   - 404.html
+   - CNAME
+   - robots.txt
+   - sitemap.xml
+   - llms.txt
+   - llms-full.txt
+   - README.md
+   - UPLOAD-INSTRUCTIONS.txt
+   - assets folder
+
+6. In GitHub, click:
+   Add file -> Upload files
+
+7. Drag all selected files into GitHub.
+
+8. Commit the files.
+
+9. Go to:
+   Settings -> Pages
+
+10. Set:
+   Source: Deploy from branch
+   Branch: main
+   Folder: root
+
+11. Save.
+
+12. In GoDaddy or Namecheap DNS for kronatrix.co.uk, add:
+
+   Type: CNAME
+   Host: solicitors
+   Points to: kronatrixai.github.io
+   TTL: Default / 1 hour
+
+13. Go back to GitHub Pages and set the custom domain to:
+
+   solicitors.kronatrix.co.uk
+
+14. Save and wait for DNS check.
+
+15. Enable HTTPS when available.
+
+16. Test:
+
+   https://solicitors.kronatrix.co.uk/
+   https://solicitors.kronatrix.co.uk/robots.txt
+   https://solicitors.kronatrix.co.uk/sitemap.xml
+   https://solicitors.kronatrix.co.uk/llms.txt
+
+17. Open Google Search Console.
+
+18. Submit sitemap:
+
+   https://solicitors.kronatrix.co.uk/sitemap.xml
+
+19. Inspect homepage URL and request indexing:
+
+   https://solicitors.kronatrix.co.uk/
+
+IMPORTANT
+
+Do not rename the assets folder.
+Do not rename the image files.
+Do not upload the whole outer ZIP directly.
+Open the folder and upload the files inside it.
+GitHub must show index.html in the root, not hidden inside another folder.
+
+NO-GUARANTEE RULE
+
+This site does not promise guaranteed AI recommendations, Google rankings, ChatGPT visibility or legal-sector results. It shows honest AI.SEO structure and technical proof.
